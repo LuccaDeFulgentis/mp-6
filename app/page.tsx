@@ -12,17 +12,13 @@ export default async function Home() {
       
 
       {session?.user ? (
-        <div className="bg-white rounded-xl p-4">
-          {session.user.image && (
-        <img
-          src={session.user.image}
-          alt="Profile picture"
-          className="w-24 h-24 rounded-full mb-3"
-        />
-        )}
+          <div className="bg-white rounded-xl p-4 flex flex-col items-center">
+            {session.user.image && (
+          <img src={session.user.image} alt="Profile picture" className="w-24 h-24 rounded-full mb-3 items-center"/>
+          )}
         
           <h2 className="text-2xl font-bold text-blue-800">
-            Hello, {session.user.name}
+            Name: {session.user.name}
           </h2>
           <p className="text-black">
             Email: {session.user.email}
