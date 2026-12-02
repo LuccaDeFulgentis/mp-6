@@ -9,9 +9,18 @@ export default async function Home() {
         OAuth App
       </h1>
 
+      
+
       {session?.user ? (
         <div className="bg-white rounded-xl p-4">
-          
+          {session.user.image && (
+        <img
+          src={session.user.image}
+          alt="Profile picture"
+          className="w-24 h-24 rounded-full mb-3"
+        />
+        )}
+        
           <h2 className="text-2xl font-bold text-blue-800">
             Hello, {session.user.name}
           </h2>
